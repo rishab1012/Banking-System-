@@ -1,4 +1,4 @@
-Source_Files/Main
+Main
 *.o
 *.out
 .DS_Store
