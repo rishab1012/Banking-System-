@@ -4,13 +4,15 @@ using namespace std;
 
 class Account{
      private:
-        int balance,mobileNum,pinCode;
+        int mobileNum,pinCode;
+        float balance;
         std::string firstName,lastName,address,state,city;
    
 
       public:
         void deposit(int);
         int getBalance();
+        int withdraw(int);
         Account();
       
      protected:

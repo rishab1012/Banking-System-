@@ -1,5 +1,6 @@
 #include "account.h"
 #include <string>
+#include<iostream>
 using namespace std;
 
 Account::Account(){
@@ -13,6 +14,18 @@ void Account::deposit(int amount){
 
 int Account::getBalance(){
        return balance;
+}
+
+int Account::withdraw(int amount){
+    if(amount > 0){
+       if(amount > balance){
+          cout<<"Insufficient balance";
+       }else{
+          balance -= amount;
+          return balance;
+       }
+    }
+    return 0;   
 }
 
 void Account::setFirstName(string firstName){
