@@ -90,7 +90,7 @@ string Account::getCity(){
     return city;
 }
 
-int Account::getMobileNum(){
+long long int Account::getMobileNum(){
     return mobileNum;
 }
 

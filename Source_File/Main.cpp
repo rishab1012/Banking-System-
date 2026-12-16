@@ -13,20 +13,30 @@ int main(){
 while(flag){
 
     cout<<endl
-        <<"select your transcation options:"<<endl
+        <<"select your transaction options:"<<endl
         <<"1.Create your account"<<endl
-        <<"2.Deposite in your account"<<endl
+        <<"2.Deposit in your account"<<endl
         <<"3.Withdraw from your account"<<endl
         <<"4.Check balance from your account"<<endl
         <<"5.Account Info."<<endl
-        <<"6.Exist"<<endl;
+        <<"6.Exit"<<endl;
         cin>>option;
     
 
             switch (option) {
             case 1:
-            cout<<endl<<"Enter first Name,last name ,address,state,city, phone number,pincode"<<endl;
-            cin>>fname>>lname>>addres>>state>>city>>num>>pin;
+            cout<<endl<<"Enter first Name:"<<endl;
+            cin>>fname;
+            cout<<"last name:"<<endl;
+            cin>>lname;
+            cout<<"Address:"<<endl;
+            getline(cin>> ws,addres);
+            cout<<"State:"<<endl;
+            cin>>state;
+            cout<<"City:"<<endl;
+            cin>>city;
+            cout<<"Phone number and pincode:"<<endl;
+            cin>>num>>pin;
             ptr->createAcc(fname,lname,addres,state,city,num,pin);
             break;
             
