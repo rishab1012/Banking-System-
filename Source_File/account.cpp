@@ -8,8 +8,13 @@ Account::Account(){
 }
 
 void Account::deposit(int amount){
-    if(amount>0)
-        balance+=amount;
+
+    if(amount<500){
+            cout<<"Cannot deposit less then 500:";
+            cin>>amount;
+    }
+       
+    balance+=amount;
 }
 
 int Account::getBalance(){
