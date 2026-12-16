@@ -4,8 +4,7 @@ using namespace std;
 
 class Account{
      private:
-        int pinCode;
-        long long int mobileNum;
+        string mobileNum,pinCode;
         float balance;
         std::string firstName,lastName,address,state,city;
    
@@ -16,7 +15,7 @@ class Account{
         virtual int withdraw(int);
         virtual void createAcc(string,string,
                 string,string,
-                string,long long int,int);
+                string,string,string);
         Account();
         virtual ~Account() = default;
       
@@ -27,13 +26,13 @@ class Account{
         void setAddress(string);
         void setState(string);
         void setCity(string);
-        void setMobileNum(long long int);
-        void setPincode(int);
+        void setMobileNum(string);
+        void setPincode(string);
         string getFirstName();
         string getLastName();
         string getAddress();
         string getState();
         string getCity();
-        long long int getMobileNum();
-        int getPinCode(); 
+        string getMobileNum();
+        string getPinCode(); 
 };

@@ -30,7 +30,7 @@ int Account::withdraw(int amount){
 
 void Account::createAcc(string fName,string lName,
                 string addr,string stat,
-                string city,long long int num,int pin){
+                string city,string num,string pin){
 
           setFirstName(fName);
                 setLastName(lName);
@@ -62,11 +62,11 @@ void Account::setCity(string city){
     this->city=city;
 }
 
-void Account::setMobileNum(long long int mobileNum){
+void Account::setMobileNum(string mobileNum){
     this->mobileNum=mobileNum;
 }
 
-void Account::setPincode(int pinCode){
+void Account::setPincode(string pinCode){
     this->pinCode=pinCode;
 }
 
@@ -90,10 +90,10 @@ string Account::getCity(){
     return city;
 }
 
-long long int Account::getMobileNum(){
+string Account::getMobileNum(){
     return mobileNum;
 }
 
-int Account::getPinCode(){
+string Account::getPinCode(){
     return pinCode;
 }
