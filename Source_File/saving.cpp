@@ -4,20 +4,6 @@ using namespace std;
 
 savingAccount::savingAccount(){}
 
-savingAccount::savingAccount(string fName,string lName,
-                string addr,string stat,
-                string city,int num,int pin)
-       {
-
-                setFirstName(fName);
-                setLastName(lName);
-                setAddress(addr);
-                setState(stat);
-                setCity(city);
-                setMobileNum(num);
-                setPincode(pin);
-                
-        }
 
 void savingAccount::getInfo(){
     cout << "Customer Details:" << endl;
@@ -27,6 +13,9 @@ void savingAccount::getInfo(){
          << "Pincode: " << getPinCode() << endl;
 }
 
-
+void savingAccount::getFullDetails(){
+     this->getInfo();
+     cout<<"Current Balance is:"<<this->getBalance()<<endl;
+}
 
 
